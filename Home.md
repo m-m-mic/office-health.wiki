@@ -1,4 +1,4 @@
-![Wiki Logo](https://github.com/ID-Start-Winter21/start-team-10/blob/518f6950ced123da67d7d2153479230ac71e6232/img-folder/wiki_banner.png)
+![Wiki Logo](https://github.com/m-m-mic/office-health/blob/518f6950ced123da67d7d2153479230ac71e6232/img-folder/wiki_banner.png)
 
 # Team 10 **Office Health** <br>
  
@@ -15,7 +15,7 @@ Die Teammitglieder sind:<br>
 
 # Hi!A Festival
 
-![Hi!A Logo](https://github.com/ID-Start-Winter21/start-team-10/blob/main/img-folder/hia_banner.png)
+![Hi!A Logo](https://github.com/m-m-mic/office-health/blob/main/img-folder/hia_banner.png)
 <!--![Screenshot 2021-11-16 092329](https://user-images.githubusercontent.com/91656527/141948038-3734fea3-f998-4b1d-ac7b-9cbe3a26b95a.png)-->
 
-Am 10.12.2021 haben wir für das Hi!A Festival unsere Alphaversion des Alexa Skills **Office Health** vorgestellt. Die Präsentation fand zwischen 14 bis 15:30 Uhr an der _Hochschule München für angewandte Wissenschaften_ vor einem Online-Publikum statt. Mehr Informationen finden sie in unserer [Sprint 2 Dokumentation](https://github.com/ID-Start-Winter21/start-team-10/wiki/Sprint-2#hia-festival).
+Am 10.12.2021 haben wir für das Hi!A Festival unsere Alphaversion des Alexa Skills **Office Health** vorgestellt. Die Präsentation fand zwischen 14 bis 15:30 Uhr an der _Hochschule München für angewandte Wissenschaften_ vor einem Online-Publikum statt. Mehr Informationen finden sie in unserer [Sprint 2 Dokumentation](https://github.com/m-m-mic/office-health/wiki/Sprint-2#hia-festival).
